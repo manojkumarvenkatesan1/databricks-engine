@@ -1,0 +1,9 @@
+,Column Names,Data Types,totalRows,uniqueValues,nullCount,nullPercentage
+0,Address,object,50002,220252,0,0.0
+1,BranchID,int64,50002,220252,0,0.0
+2,CustomerID,int64,50002,220252,0,0.0
+3,DateOfBirth,object,50002,220252,0,0.0
+4,Email,object,50002,220252,0,0.0
+5,FirstName,object,50002,220252,0,0.0
+6,LastName,object,50002,220252,0,0.0
+7,PhoneNumber,object,50002,220252,0,0.0
